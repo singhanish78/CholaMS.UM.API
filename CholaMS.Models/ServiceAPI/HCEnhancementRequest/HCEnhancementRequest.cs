@@ -1,0 +1,246 @@
+﻿
+
+namespace cholams.models.serviceapi.HCEnhancementRequest
+{
+
+    //}
+
+    // NOTE: Generated code may require at least .NET Framework 4.5 or .NET Core/Standard 2.0.
+    /// <remarks/>
+    [System.SerializableAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(AnonymousType = true, Namespace = "http://schemas.xmlsoap.org/soap/envelope/")]
+    [System.Xml.Serialization.XmlRootAttribute(Namespace = "http://schemas.xmlsoap.org/soap/envelope/", IsNullable = false)]
+    public partial class Envelope
+    {
+
+        private EnvelopeHeader headerField;
+
+        private EnvelopeBody bodyField;
+
+        /// <remarks/>
+        public EnvelopeHeader Header
+        {
+            get
+            {
+                return this.headerField;
+            }
+            set
+            {
+                this.headerField = value;
+            }
+        }
+
+        /// <remarks/>
+        public EnvelopeBody Body
+        {
+            get
+            {
+                return this.bodyField;
+            }
+            set
+            {
+                this.bodyField = value;
+            }
+        }
+    }
+
+    /// <remarks/>
+    [System.SerializableAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(AnonymousType = true, Namespace = "http://schemas.xmlsoap.org/soap/envelope/")]
+    public partial class EnvelopeHeader
+    {
+
+        private header headerField;
+
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Namespace = "http://schemas.cordys.com/General/1.0/")]
+        public header header
+        {
+            get
+            {
+                return this.headerField;
+            }
+            set
+            {
+                this.headerField = value;
+            }
+        }
+    }
+
+    /// <remarks/>
+    [System.SerializableAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(AnonymousType = true, Namespace = "http://schemas.cordys.com/General/1.0/")]
+    [System.Xml.Serialization.XmlRootAttribute(Namespace = "http://schemas.cordys.com/General/1.0/", IsNullable = false)]
+    public partial class header
+    {
+
+        private string msgidField;
+
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute("msg-id")]
+        public string msgid
+        {
+            get
+            {
+                return this.msgidField;
+            }
+            set
+            {
+                this.msgidField = value;
+            }
+        }
+    }
+
+    /// <remarks/>
+    [System.SerializableAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(AnonymousType = true, Namespace = "http://schemas.xmlsoap.org/soap/envelope/")]
+    public partial class EnvelopeBody
+    {
+
+        private HCEnhancementRequestResponse hCEnhancementRequestResponseField;
+
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Namespace = "http://schemas.cordys.com/healthclaims")]
+        public HCEnhancementRequestResponse HCEnhancementRequestResponse
+        {
+            get
+            {
+                return this.hCEnhancementRequestResponseField;
+            }
+            set
+            {
+                this.hCEnhancementRequestResponseField = value;
+            }
+        }
+    }
+
+    /// <remarks/>
+    [System.SerializableAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(AnonymousType = true, Namespace = "http://schemas.cordys.com/healthclaims")]
+    [System.Xml.Serialization.XmlRootAttribute(Namespace = "http://schemas.cordys.com/healthclaims", IsNullable = false)]
+    public partial class HCEnhancementRequestResponse
+    {
+
+        private HCEnhancementRequestResponseResponse responseField;
+
+        private string preserveSpaceField;
+
+        private byte qAccessField;
+
+        private string qValuesField;
+
+        /// <remarks/>
+        public HCEnhancementRequestResponseResponse Response
+        {
+            get
+            {
+                return this.responseField;
+            }
+            set
+            {
+                this.responseField = value;
+            }
+        }
+
+        /// <remarks/>
+        [System.Xml.Serialization.XmlAttributeAttribute()]
+        public string preserveSpace
+        {
+            get
+            {
+                return this.preserveSpaceField;
+            }
+            set
+            {
+                this.preserveSpaceField = value;
+            }
+        }
+
+        /// <remarks/>
+        [System.Xml.Serialization.XmlAttributeAttribute()]
+        public byte qAccess
+        {
+            get
+            {
+                return this.qAccessField;
+            }
+            set
+            {
+                this.qAccessField = value;
+            }
+        }
+
+        /// <remarks/>
+        [System.Xml.Serialization.XmlAttributeAttribute()]
+        public string qValues
+        {
+            get
+            {
+                return this.qValuesField;
+            }
+            set
+            {
+                this.qValuesField = value;
+            }
+        }
+    }
+
+    /// <remarks/>
+    [System.SerializableAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(AnonymousType = true, Namespace = "http://schemas.cordys.com/healthclaims")]
+    public partial class HCEnhancementRequestResponseResponse
+    {
+
+        private string sTATUSField;
+
+        private string cLAIMSTATUSField;
+
+        private string eRRMESSSAGEField;
+
+        /// <remarks/>
+        public string STATUS
+        {
+            get
+            {
+                return this.sTATUSField;
+            }
+            set
+            {
+                this.sTATUSField = value;
+            }
+        }
+
+        /// <remarks/>
+        public string CLAIMSTATUS
+        {
+            get
+            {
+                return this.cLAIMSTATUSField;
+            }
+            set
+            {
+                this.cLAIMSTATUSField = value;
+            }
+        }
+
+        /// <remarks/>
+        public string ERRMESSSAGE
+        {
+            get
+            {
+                return this.eRRMESSSAGEField;
+            }
+            set
+            {
+                this.eRRMESSSAGEField = value;
+            }
+        }
+    }
+
+}

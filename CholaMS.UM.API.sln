@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30114.105
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CholaMS.UM.API", "CholaMS.UM.API\CholaMS.UM.API.csproj", "{C06A7104-815F-4FF1-9F92-F4DA0EE0E129}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CholaMS.API", "CholaMS.API\CholaMS.API.csproj", "{2CDBBC8D-70F8-42E2-A180-6784DF65BE57}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CholaMS.Business", "CholaMS.Business\CholaMS.Business.csproj", "{FEB60648-CD62-4D79-973A-CF3E6395C2CA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CholaMS.Repositary", "CholaMS.Repositary\CholaMS.Repositary.csproj", "{A32EFA31-1DBB-4567-8315-FF5D07085485}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CholaMS.Services", "CholaMS.Services\CholaMS.Services.csproj", "{0268FF2E-FF84-424F-BE30-AA5262585EF3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CholaMS.Models", "CholaMS.Models\CholaMS.Models.csproj", "{4AF82289-8550-4161-85F9-A350D9BB4950}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CholaMS.CrossCuttings", "CholaMS.CrossCuttings\CholaMS.CrossCuttings.csproj", "{F5AA891D-4253-43BA-90CB-7D8569DABA14}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C06A7104-815F-4FF1-9F92-F4DA0EE0E129}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C06A7104-815F-4FF1-9F92-F4DA0EE0E129}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C06A7104-815F-4FF1-9F92-F4DA0EE0E129}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C06A7104-815F-4FF1-9F92-F4DA0EE0E129}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2CDBBC8D-70F8-42E2-A180-6784DF65BE57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2CDBBC8D-70F8-42E2-A180-6784DF65BE57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2CDBBC8D-70F8-42E2-A180-6784DF65BE57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2CDBBC8D-70F8-42E2-A180-6784DF65BE57}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FEB60648-CD62-4D79-973A-CF3E6395C2CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FEB60648-CD62-4D79-973A-CF3E6395C2CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FEB60648-CD62-4D79-973A-CF3E6395C2CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FEB60648-CD62-4D79-973A-CF3E6395C2CA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A32EFA31-1DBB-4567-8315-FF5D07085485}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A32EFA31-1DBB-4567-8315-FF5D07085485}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A32EFA31-1DBB-4567-8315-FF5D07085485}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A32EFA31-1DBB-4567-8315-FF5D07085485}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0268FF2E-FF84-424F-BE30-AA5262585EF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0268FF2E-FF84-424F-BE30-AA5262585EF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0268FF2E-FF84-424F-BE30-AA5262585EF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0268FF2E-FF84-424F-BE30-AA5262585EF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4AF82289-8550-4161-85F9-A350D9BB4950}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4AF82289-8550-4161-85F9-A350D9BB4950}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4AF82289-8550-4161-85F9-A350D9BB4950}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4AF82289-8550-4161-85F9-A350D9BB4950}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F5AA891D-4253-43BA-90CB-7D8569DABA14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5AA891D-4253-43BA-90CB-7D8569DABA14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5AA891D-4253-43BA-90CB-7D8569DABA14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5AA891D-4253-43BA-90CB-7D8569DABA14}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {494BA3E8-98C3-4EEE-8497-D00A471B16AB}
+	EndGlobalSection
+EndGlobal

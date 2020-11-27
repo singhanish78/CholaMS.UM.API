@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CholaMS.CrossCuttings\CholaMS.CrossCuttings.csproj" />
+    <ProjectReference Include="..\CholaMS.Models\CholaMS.Models.csproj" />
+    <ProjectReference Include="..\CholaMS.Repositary\CholaMS.Repositary.csproj" />
+    <ProjectReference Include="..\CholaMS.Services\CholaMS.Services.csproj" />
+  </ItemGroup>
+
+</Project>
