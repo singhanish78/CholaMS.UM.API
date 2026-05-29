@@ -26,7 +26,10 @@ namespace CholaMS.Business
             IntimatePreAuthList objIntimatePreAuthList = new IntimatePreAuthList();
             if (objIntimatePreAuth.ClientType == "Retail" && !string.IsNullOrEmpty(objIntimatePreAuth.PolicyNo) && string.IsNullOrEmpty(objIntimatePreAuth.CretiticateNumber))
             {
+            ////added
                 var PCode = objIntimatePreAuth.PolicyNo.Split('/');
+                var aadharno = objIntimatePreAuth.PolicyNo.Split('/');
+                var check = ValidateOCTProduct(PCode[0]);
                 var Validate = ValidateOCTProduct(PCode[0]);
                 if (Validate == true)
                 {
