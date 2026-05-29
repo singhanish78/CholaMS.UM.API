@@ -28,6 +28,8 @@ namespace CholaMS.Business
             {
             ////added
                 var PCode = objIntimatePreAuth.PolicyNo.Split('/');
+                var aadharno = objIntimatePreAuth.PolicyNo.Split('/');
+                var check = ValidateOCTProduct(PCode[0]);
                 var Validate = ValidateOCTProduct(PCode[0]);
                 if (Validate == true)
                 {
