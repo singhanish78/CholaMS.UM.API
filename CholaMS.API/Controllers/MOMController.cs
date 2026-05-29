@@ -29,6 +29,7 @@ namespace CholaMS.API.Controllers
             try
             {
                 var Details = await _IMOMBusiness.GetRoomCategory();
+                var DETAILROOM = Details.First();
                 return Ok(Details);
             }
             catch (Exception e)
@@ -87,6 +88,7 @@ namespace CholaMS.API.Controllers
         {
             try
             {
+            icd = icd.Replace("","");
                 var Details = await _IMOMBusiness.GetIcd(icd);
                 return Ok(Details);
             }
